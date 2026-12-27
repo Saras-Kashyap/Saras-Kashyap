@@ -67,15 +67,6 @@ I enjoy exploring the intersection of software engineering, machine learning, an
 
 [View Repository](YOUR_LEGAL_AI_REPOSITORY_URL)
 
-### 5. OORJA – University Cultural Club Website
-
-- Developed a website for the OORJA cultural club.
-- Worked on frontend development and interactive user interfaces.
-
-**Tech:** React · JavaScript · Vite · CSS
-
-[View Repository](https://github.com/Saras-Kashyap/Oorja-website)
-
 ---
 
 ## 🛠️ Technical Skills
